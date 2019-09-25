@@ -6,7 +6,7 @@ This should produce the executable at \~/go/bin/sklt ("\~" denoting your home di
 
 If you want to use the translation table, copy the layouts.tsv somewhere (for example, in \~/.config/sklt) and edit it, or create a new file with just the layouts that you use, or just use the default one. You can edit it with a plain text editor or a spreadsheet program that can import and export TSV.
 
-Replace the status_command in your sway configuration with sklt command line. Example:
+Replace the status_command in your sway configuration with SKLT command line. Example:
 
     bar {
         position top
