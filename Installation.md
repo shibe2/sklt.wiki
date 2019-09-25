@@ -4,7 +4,7 @@ You need to compile it with [Go](https://golang.org) tools. The usual way is
 
 This should produce the executable at \~/go/bin/sklt ("\~" denoting your home directory). Now you either put the executable in PATH or just specify the full path in the configuration.
 
-If you want to use the translation table, copy the layouts.tsv somewhere (for example, in \~/.config/sklt) and edit it, or create a new file with just the layouts that you use, or just use the default one.
+If you want to use the translation table, copy the layouts.tsv somewhere (for example, in \~/.config/sklt) and edit it, or create a new file with just the layouts that you use, or just use the default one. You can edit it with a plain text editor or a spreadsheet program that can import and export TSV.
 
 Replace the status_command in your sway configuration with sklt command line. Example:
 
